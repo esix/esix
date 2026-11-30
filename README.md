@@ -260,4 +260,21 @@
     </td>
   </tr>
 </table>
+<table align="left">
+  <tr>
+    <td align="center" valign="middle" height="146">
+      <img src="_files/legal-crime.gif" alt="Legal Crime, a TypeScript browser port of the gangster real-time strategy game" width="120" height="90">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <sub><em>Legal Crime<br>TypeScript port</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/esix/legal-crime">Source</a> &middot; <a href="https://esix.github.io/demo/legal-crime/">Demo</a>
+    </td>
+  </tr>
+</table>
 <br clear="all">
