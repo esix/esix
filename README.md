@@ -277,4 +277,21 @@
     </td>
   </tr>
 </table>
+<table align="left">
+  <tr>
+    <td align="center" valign="middle" height="146">
+      <img src="_files/snowcraft.gif" alt="SnowCraft, a browser port of the 1998 snowball fight game" width="120" height="65">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <sub><em>SnowCraft<br>React port</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/esix/snowcraft">Source</a> &middot; <a href="https://esix.github.io/demo/snowcraft/">Demo</a>
+    </td>
+  </tr>
+</table>
 <br clear="all">
